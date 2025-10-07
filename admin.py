@@ -1,6 +1,3 @@
-# Name: Maleesha Perera
-# Student Number: 10677559
-
 import json
 
 
@@ -127,6 +124,3 @@ while True:
         
     else:
         print('invalid answer, please try again')
-        
-
-# If you have been paid to write this program, please delete this comment.
